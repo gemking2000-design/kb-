@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kbdisplacement",
+  "version": "1.2.0",
+  "name": "KB Displacement",
+  "environment": "*",
+  "mixins": ["kbdisplacement.mixins.json"],
+  "entrypoints": { "main": ["kbmod.KbMod"], "client": ["kbmod.KbClient"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.0", "java": ">=21", "fabric-api": "*" }
+}

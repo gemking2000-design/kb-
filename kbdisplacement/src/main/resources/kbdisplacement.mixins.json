@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "kbmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["KnockbackMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
